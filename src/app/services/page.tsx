@@ -174,8 +174,6 @@ export default function ServicesPage() {
                     <h4 className="font-bold text-[#2C2C2C] mb-1 font-serif text-lg">Déplacement à domicile</h4>
                     <p className="text-gray-600 text-sm leading-relaxed">
                       Avec mon futon (+10 euros de déplacement) ou votre table de massage / futon ou tapis de yoga rembourré).
-                      <br />
-                      <span className="text-xs text-[#8F4626] font-bold mt-2 block">Je ne reçois plus à mon domicile pour le moment.</span>
                     </p>
                   </div>
                 </div>
@@ -183,12 +181,12 @@ export default function ServicesPage() {
             </div>
 
             {/* Packages Card */}
-            <div className="bg-white rounded-2xl shadow-sm p-8 md:p-10 transition-transform hover:scale-[1.01] duration-500 flex flex-col">
+            <div className="bg-white rounded-2xl shadow-sm p-6 md:p-8 transition-transform hover:scale-[1.01] duration-500 flex flex-col self-start w-full max-w-md justify-self-center">
               <h3 className="text-3xl font-serif text-[#8F4626] mb-4 font-bold">Forfaits</h3>
               <p className="text-gray-500 mb-8 italic text-sm border-l-4 border-[#D17A4A] pl-4 py-1 bg-gray-50 rounded-r-lg">
                 Valables 6 mois, non nominatifs (partageables avec vos proches), et divisibles comme vous le souhaitez.
               </p>
-              <div className="space-y-6 flex-grow">
+              <div className="space-y-6">
                 {packages.map((pkg, i) => (
                   <div key={i} className="flex justify-between items-center border-b border-gray-100 pb-4 group hover:bg-[#FDFBF7] transition-colors rounded-lg px-2 -mx-2">
                     <span className="text-xl text-[#2C2C2C] font-serif font-medium">{pkg.duration}</span>
@@ -201,7 +199,7 @@ export default function ServicesPage() {
               </div>
 
               {/* Reserve Button for Packages (Optional, just visual balance) */}
-              <div className="mt-8 pt-6 text-center border-t border-gray-100">
+              <div className="mt-5 pt-4 text-center border-t border-gray-100">
                 <p className="text-sm text-gray-400 mb-4">Envie de commencer un suivi régulier ?</p>
                 <Button
                   onClick={() => document.getElementById("booking")?.scrollIntoView({ behavior: "smooth" })}
