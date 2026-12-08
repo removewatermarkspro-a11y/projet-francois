@@ -74,7 +74,8 @@ export default function ContactPage() {
                                 <MapPin className="w-6 h-6 text-[#8F4626] mt-1" />
                                 <div>
                                     <h3 className="font-semibold text-gray-900">Zone d'intervention</h3>
-                                    <p className="text-gray-600 font-medium">Paris est et banlieue proche<br />(Déplacement à domicile)</p>
+                                    <p className="text-gray-600 font-medium">Accueil sur rendez-vous Villa des bruyères, Les Lilas</p>
+                                    <p className="text-gray-600 font-medium mt-2">Déplacement à domicile Paris Nord-est et proche banlieue</p>
                                 </div>
                             </div>
 
