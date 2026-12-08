@@ -7,7 +7,7 @@ import { motion } from "framer-motion";
 
 export function BookingSection() {
     return (
-        <Section id="booking" className="bg-terre py-24 relative">
+        <Section id="booking" className="bg-terre py-24 relative scroll-mt-20 lg:scroll-mt-24">
             {/* Gradient Fade from previous section */}
             <div className="absolute top-0 left-0 w-full h-32 bg-gradient-to-b from-[#EBE9E4] to-transparent pointer-events-none" />
             <div className="text-center max-w-3xl mx-auto mb-12">

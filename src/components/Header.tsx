@@ -50,14 +50,14 @@ export function Header() {
         };
     }, [isOpen]);
 
-    const isScrolledState = scrolled || !isHome;
+    const hasSolidHeader = scrolled || !isHome || isOpen;
 
     return (
         <>
             <header
                 className={cn(
                     "fixed top-0 left-0 right-0 z-[110] transition-all duration-500 ease-in-out",
-                    isScrolledState ? "py-2 bg-[#8F4626] shadow-lg" : "py-6 bg-gradient-to-b from-black/20 to-transparent"
+                    hasSolidHeader ? "py-2 bg-terre shadow-lg" : "py-6 bg-gradient-to-b from-black/20 to-transparent"
                 )}
             >
                 <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
@@ -91,7 +91,7 @@ export function Header() {
                         </a>
                         <Button
                             size="sm"
-                            className="rounded-full px-8 bg-white/10 backdrop-blur border border-white/30 text-white hover:bg-white hover:text-[#8F4626]"
+                            className="px-8 border-white/60"
                             onClick={reserve}
                         >
                             Réserver
@@ -117,7 +117,7 @@ export function Header() {
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         exit={{ opacity: 0 }}
-                        className="lg:hidden fixed inset-0 z-[100] flex flex-col pt-32 bg-[#8F4626] overflow-y-auto" // Added overflow-y-auto for mobile menu content scrolling
+                        className="lg:hidden fixed inset-0 z-[100] flex flex-col pt-32 bg-terre overflow-y-auto"
                     >
                         <div className="container mx-auto px-4 flex flex-col gap-8 items-center text-center pb-20">
                             {navLinks.map((link) => (
@@ -138,7 +138,7 @@ export function Header() {
                             </a>
                             <Button
                                 size="lg"
-                                className="mt-4 rounded-full px-10 text-base bg-white text-[#8F4626] hover:bg-gray-100"
+                                className="mt-4 border-white/60"
                                 onClick={reserve}
                             >
                                 Réserver

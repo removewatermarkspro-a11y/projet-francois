@@ -36,15 +36,14 @@
   h6 {
     font-family: var(--font-serif) !important;
   }
+}
 
-  /* Utility to use the Earth Texture */
-  .bg-terre {
-    background-color: #8F4626;
-    background-image: url('/fond-terre.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-  }
+@utility bg-terre {
+  background-color: var(--color-primary);
+  background-image: url('/fond-terre.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 @keyframes fadeInUp {

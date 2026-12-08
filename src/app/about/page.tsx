@@ -9,12 +9,12 @@ import { motion } from "framer-motion";
 
 export default function AboutPage() {
     return (
-        <main className="min-h-screen overflow-x-clip bg-[#FDFBF7]">
+        <main className="min-h-screen overflow-x-clip bg-background pt-20 lg:pt-24">
             <Header />
 
             {/* Hero / Intro */}
-            <Section className="pt-32 pb-20">
-                <div className="grid md:grid-cols-2 gap-12 items-center">
+            <Section className="py-12 md:py-20">
+                <div className="grid gap-8 lg:grid-cols-2 lg:gap-12 items-center">
                     {/* Image Side */}
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
@@ -28,7 +28,7 @@ export default function AboutPage() {
                             alt="François - Masseur"
                             fill
                             priority
-                            sizes="(max-width: 768px) 100vw, 50vw"
+                            sizes="(max-width: 432px) calc(100vw - 32px), 400px"
                             className="object-cover"
                         />
                     </motion.div>
@@ -41,8 +41,8 @@ export default function AboutPage() {
                         className="flex flex-col justify-center"
                     >
 
-                        <h1 className="text-5xl md:text-6xl font-serif text-[#2C2C2C] mb-8 leading-tight">
-                            Mon <span className="italic">Parcours</span>
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif text-foreground mb-8 leading-tight">
+                            Mon <span className="italic text-primary">Parcours</span>
                         </h1>
 
                         <div className="space-y-6 text-gray-600 font-sans text-lg font-medium leading-relaxed">

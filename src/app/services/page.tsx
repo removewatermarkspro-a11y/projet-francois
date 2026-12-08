@@ -67,10 +67,8 @@ export default function ServicesPage() {
       <Header />
 
       {/* Hero Section */}
-      <Section className="relative overflow-hidden bg-[#8F4626] py-20 text-white">
-        <Image src="/fond-terre.png" alt="" fill priority sizes="100vw" className="object-cover" />
-        <div className="absolute inset-0 bg-black/15" aria-hidden="true" />
-        <div className="relative z-10 text-center max-w-3xl mx-auto">
+      <Section className="bg-terre py-16 md:py-20 text-white">
+        <div className="text-center max-w-3xl mx-auto">
           <span className="text-white/70 font-sans font-medium tracking-[0.2em] uppercase text-xs mb-4 block">
             Ma Carte
           </span>
@@ -100,7 +98,7 @@ export default function ServicesPage() {
 
       {/* Services Grid */}
       <Section>
-        <div className="grid md:grid-cols-3 gap-10">
+        <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2 lg:gap-10">
           {serviceCategories.map((service, index) => (
             <motion.div
               key={index}
@@ -117,11 +115,12 @@ export default function ServicesPage() {
                   src={service.image}
                   alt={service.title}
                   fill
+                  sizes="(min-width: 1100px) 500px, (min-width: 768px) 50vw, 100vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 
-              <div className="p-8 flex flex-col flex-grow">
+              <div className="p-5 sm:p-8 flex flex-col flex-grow">
                 <h3 className="text-3xl font-serif text-[#2C2C2C] mb-4 group-hover:text-[#8F4626] transition-colors">
                   {service.title}
                 </h3>
@@ -133,8 +132,7 @@ export default function ServicesPage() {
                 <div className="mt-auto border-t border-gray-100 pt-6">
                   <div className="flex justify-end items-center text-[#2C2C2C] font-semibold font-sans mb-4">
                     <Button
-                      variant="outline"
-                      className="group/btn relative px-8 py-6 border-[#8F4626] text-[#8F4626] hover:bg-[#8F4626] hover:text-white rounded-full font-serif text-sm tracking-widest uppercase transition-all duration-300 w-full md:w-auto"
+                      className="group/btn relative px-6 py-3 w-full md:w-auto"
                       onClick={() => document.getElementById("booking")?.scrollIntoView({ behavior: "smooth" })}
                     >
                       <span className="relative z-10 flex items-center justify-center gap-3">
