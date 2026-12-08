@@ -39,6 +39,7 @@
 
   /* Utility to use the Earth Texture */
   .bg-terre {
+    background-color: #8F4626;
     background-image: url('/fond-terre.png');
     background-size: cover;
     background-position: center;
