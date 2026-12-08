@@ -63,12 +63,14 @@ const packages = [
 
 export default function ServicesPage() {
   return (
-    <main className="min-h-screen flex flex-col pt-20 bg-[#FDFBF7]">
+    <main className="min-h-screen flex flex-col pt-20 lg:pt-24 bg-[#FDFBF7]">
       <Header />
 
       {/* Hero Section */}
-      <Section className="bg-terre py-20 text-white">
-        <div className="text-center max-w-3xl mx-auto">
+      <Section className="relative overflow-hidden bg-[#8F4626] py-20 text-white">
+        <Image src="/fond-terre.png" alt="" fill priority sizes="100vw" className="object-cover" />
+        <div className="absolute inset-0 bg-black/15" aria-hidden="true" />
+        <div className="relative z-10 text-center max-w-3xl mx-auto">
           <span className="text-white/70 font-sans font-medium tracking-[0.2em] uppercase text-xs mb-4 block">
             Ma Carte
           </span>
