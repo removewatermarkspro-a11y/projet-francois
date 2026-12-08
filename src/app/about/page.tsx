@@ -9,7 +9,7 @@ import { motion } from "framer-motion";
 
 export default function AboutPage() {
     return (
-        <main className="min-h-screen bg-[#FDFBF7]">
+        <main className="min-h-screen overflow-x-clip bg-[#FDFBF7]">
             <Header />
 
             {/* Hero / Intro */}
@@ -20,7 +20,7 @@ export default function AboutPage() {
                         initial={{ opacity: 0, x: -30 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.8 }}
-                        className="relative h-[400px] w-[400px] mx-auto rounded-full overflow-hidden shadow-2xl"
+                        className="relative aspect-square w-full max-w-[400px] mx-auto rounded-full overflow-hidden shadow-2xl"
                     >
                         {/* Updated to francois.jpg as requested */}
                         <Image
